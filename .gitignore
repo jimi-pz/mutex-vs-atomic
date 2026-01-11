@@ -1,0 +1,9 @@
+# Bench / profiling outputs
+*.out
+*.pprof
+bench/results_*.txt
+
+# Editors / OS
+.DS_Store
+.vscode/
+.idea/
